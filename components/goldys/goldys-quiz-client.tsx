@@ -45,7 +45,7 @@ const QUESTIONS: Q[] = [
   },
   {
     id: "time",
-    prompt: "What’s your favorite time to enjoy cannabis?",
+    prompt: "What's your favorite time to enjoy flower?",
     options: [
       { label: "Mornings to kick off the day", persona: "Fruity Dreamer" },
       { label: "Afternoons for creativity/social energy", persona: "Fruity Dreamer" },
@@ -55,7 +55,7 @@ const QUESTIONS: Q[] = [
   },
   {
     id: "wine",
-    prompt: "If cannabis was wine, your taste would be:",
+    prompt: "If flower was wine, your taste would be:",
     options: [
       { label: "Crisp white (refreshing, light)", persona: "Fruity Dreamer" },
       { label: "Bold red (deep, complex, strong)", persona: "Gas Lover" },
@@ -85,7 +85,7 @@ const QUESTIONS: Q[] = [
   },
   {
     id: "feel",
-    prompt: "How do you want your cannabis to feel?",
+    prompt: "How do you want your flower to feel?",
     options: [
       { label: "Clear-headed & creative", persona: "Fruity Dreamer" },
       { label: "Heavy-hitting & euphoric", persona: "Gas Lover" },
@@ -183,7 +183,7 @@ export default function GoldysQuizClient() {
             <div className="rounded-lg overflow-hidden md:w-[280px] md:h-[220px] w-full" style={{ height: 220 }}>
               <img 
                 src="/images/farm-landscape.png" 
-                alt="Emerald Triangle farm landscape with golden hour lighting and cannabis fields"
+                alt="Emerald Triangle farm landscape with golden hour lighting and flower fields"
                 className="w-full h-full object-cover"
               />
             </div>

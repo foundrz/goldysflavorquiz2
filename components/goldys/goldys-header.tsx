@@ -7,7 +7,7 @@ export default function GoldysHeader() {
         <img src="/images/goldys-logo.png" alt="Goldy's Flower logo" className="h-12 w-auto md:h-14" />
         <div className="flex-1" />
         <div className="hidden md:block text-right">
-          <p className="text-xs font-medium text-muted-foreground">Premium, sun-grown THCa</p>
+          <p className="text-xs font-medium text-muted-foreground">Premium, sun-grown flower</p>
           <p className="text-xs text-muted-foreground">Emerald Triangle • Ships to 39+ states</p>
         </div>
       </div>

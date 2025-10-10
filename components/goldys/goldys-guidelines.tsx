@@ -21,7 +21,7 @@ export default function GoldysGuidelines({ onAgree }: { onAgree: () => void }) {
         <li className="flex items-start gap-3">
           <span className="badge-round shrink-0">2</span>
           <p className="leading-relaxed text-gray-700">
-            Use responsibly. Our sun-grown THCa flower is smoother and tastier than mass-produced cannabis — please
+            Use responsibly. Our sun-grown flower is smoother and tastier than mass-produced alternatives — please
             enjoy responsibly.
           </p>
         </li>

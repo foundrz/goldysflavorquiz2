@@ -54,7 +54,7 @@ export default function GoldysReveal({
           </a>
         </div>
 
-        <p className="mt-3 text-xs text-muted-foreground">Farm Bill compliant THCa. Availability varies by state.</p>
+        <p className="mt-3 text-xs text-muted-foreground">Farm Bill compliant. Availability varies by state.</p>
       </div>
     </section>
   )

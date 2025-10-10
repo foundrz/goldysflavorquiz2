@@ -9,7 +9,7 @@ export default function GoldysIntro() {
         <div className="rounded-lg overflow-hidden aspect-[3/4] md:h-[180px] w-full">
           <img 
             src="/images/farm-landscape.png" 
-            alt="Emerald Triangle farm landscape with golden hour lighting and cannabis fields"
+            alt="Emerald Triangle farm landscape with golden hour lighting and flower fields"
             className="w-full h-full object-cover"
           />
         </div>
